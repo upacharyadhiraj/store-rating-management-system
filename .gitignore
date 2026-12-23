@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+.cache/
+.vite/
+.eslintcache
+coverage/
+
+# Local database backups
+*.dump
+*.backup
+*.sql.bak
+*.sqlite
+*.sqlite-journal
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
